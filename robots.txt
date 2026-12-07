@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# REPLACE BEFORE LAUNCH: change YOUR-DOMAIN to the final custom domain.
+Sitemap: https://YOUR-DOMAIN/sitemap.xml
